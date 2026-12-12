@@ -39,7 +39,7 @@
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 26px monospace'; ctx.textAlign = 'center';
     ctx.fillText('ARCTIC WING PATROL', 240, 200);
     ctx.fillStyle = '#b0bec5'; ctx.font = '12px monospace';
-    ctx.fillText('Unofficial fan game', 240, 226);
+    ctx.fillText('Cold air. Hot missiles.', 240, 226);
     ctx.fillText('ARCTIC PATROL', 240, 250);
     const hiscore = +(localStorage.getItem('deadly_hiscore') || 0);
     if (hiscore) ctx.fillText(`HISCORE ${hiscore}`, 240, 280);

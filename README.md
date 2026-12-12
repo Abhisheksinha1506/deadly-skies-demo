@@ -4,7 +4,7 @@
 
 Fast aerial dogfights over the Arctic with four weapons, power-ups and special-move key combos.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://arctic-wing-patrol.vercel.app
 
@@ -66,7 +66,7 @@ game/tests/smoke.js` without a browser.
 
 - Hidden special moves hinted at in the README (Speed-Up, Airbrake,
   Fist of Fire, Cloaking, Disrupt controls)
-- WebAudio chiptune homage to DRUM.BNK / MELODIC.BNK
+- WebAudio chiptune music
 
 ## Credits
 

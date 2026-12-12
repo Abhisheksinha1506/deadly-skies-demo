@@ -2,7 +2,6 @@ arcade
 cold-war
 dogfight
 flight-sim
-fan-game
 browser-game
 html5-canvas
 javascript
