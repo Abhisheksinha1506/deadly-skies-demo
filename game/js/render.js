@@ -1,5 +1,4 @@
 'use strict';
-// Deadly Skies tribute — renderer: arctic top-down dogfight.
 const RENDER = (() => {
   const D = DATA;
   let cv, ctx, W, H;

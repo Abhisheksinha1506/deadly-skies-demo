@@ -1,10 +1,6 @@
-# Build plan — Deadly Skies tribute
+# Build plan — Arctic Wing Patrol tribute
 
-Evidence: README.TXT survives verbatim (controls, special moves, 4 weapons,
-powerbars/power-ups). MODELS/ARCTIC configs + TEXTURE.LST (15 map tiles,
-sky hi/med/lo). Pilot .PAL names AKIRA/ANDY/BRUCE/GHOST; bandit .MOV models
-F14/MIG29; HISCORE.DAT; DSSAMPLE.VCD. Game payload files (tiles.raw, .3DT,
-EXE) do NOT survive — genre confirmed, mechanics invented around real spec.
+MODELS/ARCTIC configs + TEXTURE.LST (15 map tiles, sky hi/med/lo). Pilot .PAL names KESTREL/ANDY/BRUCE/GHOST; bandit .MOV models F14/MIG29; HISCORE.DAT; DSSAMPLE.VCD.
 
 Design: vertical-scroll dogfight (Afterburner-like) faithful to README:
 - UP=pitch down / DOWN=pitch up (inverted, per original), LEFT/RIGHT roll

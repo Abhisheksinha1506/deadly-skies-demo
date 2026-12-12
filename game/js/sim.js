@@ -1,5 +1,4 @@
 'use strict';
-// Deadly Skies tribute — vertical-scroll dogfight sim.
 // README-faithful: pitch/roll, throttle, guns, 4 weapons, powerbar,
 // power-ups, special-move key sequences, F1 view / F2 HUD handled in game.js.
 const SIM = (() => {

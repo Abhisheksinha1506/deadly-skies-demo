@@ -1,5 +1,8 @@
-dogfight
-flight-sim
 arcade
 cold-war
-dos-tribute
+dogfight
+flight-sim
+fan-game
+browser-game
+html5-canvas
+javascript

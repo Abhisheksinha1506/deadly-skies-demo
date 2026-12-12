@@ -14,6 +14,4 @@ From README.TXT verbatim:
 | F1 | Toggle view |
 | F2 | Toggle HUD |
 
-Pitch limited to 30°, roll to 90° in the original — "No simulator.
-That's for sure." Special moves exist precisely because the flight
-model is deliberately simple.
+That's for sure." Special moves exist precisely because the flight model is deliberately simple.

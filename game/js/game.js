@@ -1,5 +1,4 @@
 'use strict';
-// Deadly Skies tribute — shell: input, title/lose/win, view toggle (F1), HUD (F2).
 (function () {
   const cv = document.getElementById('game');
   RENDER.init(cv); RENDER.resize();
@@ -38,15 +37,15 @@
     const ctx = cv.getContext('2d');
     ctx.fillStyle = 'rgba(8,16,26,0.72)'; ctx.fillRect(0, 0, 480, 640);
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 26px monospace'; ctx.textAlign = 'center';
-    ctx.fillText('DEADLY SKIES', 240, 200);
+    ctx.fillText('ARCTIC WING PATROL', 240, 200);
     ctx.fillStyle = '#b0bec5'; ctx.font = '12px monospace';
-    ctx.fillText('one-level dogfight demo tribute', 240, 226);
-    ctx.fillText('ARCTIC PATROL — MODELS/ARCTIC', 240, 250);
+    ctx.fillText('Unofficial fan game', 240, 226);
+    ctx.fillText('ARCTIC PATROL', 240, 250);
     const hiscore = +(localStorage.getItem('deadly_hiscore') || 0);
     if (hiscore) ctx.fillText(`HISCORE ${hiscore}`, 240, 280);
     ctx.fillStyle = '#eceff1';
     const lines = [
-      'UP/DOWN  pitch (UP = nose down, per original)',
+      'UP/DOWN  pitch (UP = nose down)',
       'LEFT/RIGHT roll    SHIFT/Ctrl throttle',
       'SPACE guns    ALT missile (needs lock)    B backfire    G glidebomb',
       'Special moves (press in ~0.7s):',

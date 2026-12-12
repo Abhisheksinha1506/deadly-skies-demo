@@ -1,13 +1,11 @@
 'use strict';
-// Deadly Skies (one-level demo) — Fan Tribute.
-// Evidence: README.TXT (real, survives) — dogfight demo, powerbars,
 // power-ups, special moves, controls (UP=pitch down!, DOWN=pitch up,
 // RIGHT/LEFT roll, SPACE guns, ALT/ENTER missile, SHIFT/Ctrl throttle,
 // F1 view toggle, F2 HUD), 4 weapons (heat seeker ×8 lock-on, backfire
 // ×8, glidebombs ×2 with manual detonate, heavy cannons w/ close homing),
 // special moves (Loop D-D-U, Roll R-D-L-U, Cobra U-U-D, Quickturn D-D-L),
 // ~500-750ms combo window. MODELS/ARCTIC = arctic level. Pilots:
-// AKIRA/ANDY/BRUCE/GHOST (.PAL). Bandits: F14, MIG29 (.MOV). HISCORE.DAT.
+// KESTREL/ANDY/BRUCE/GHOST (.PAL). Bandits: F14, MIG29 (.MOV). HISCORE.DAT.
 const DATA = (() => {
   const WORLD = { w: 480, h: 640 };       // screen-space dogfight arena
   const PLAYER = {

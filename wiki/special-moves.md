@@ -1,7 +1,6 @@
 # Special Moves
 
-Triggered by key combinations within ~500–750 ms. Tribute maps them
-to arrow/WASD direction sequences:
+Triggered by key combinations within ~500–750 ms.
 
 - **LOOP** — Down, Down, Up: tight loop (barrel-roll visual + brief evasion)
 - **ROLL** — Right, Down, Left, Up: barrel roll
