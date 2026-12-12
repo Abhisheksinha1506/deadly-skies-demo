@@ -1,5 +1,7 @@
 # Deadly Skies — Arctic Patrol Fan Tribute
 
+![Concept art: A grey fighter loops out of a missile's path above arctic ice floes while a bandit burns.](docs/concept-art.svg)
+
 ## Overview
 
 Deadly Skies was a DOS dogfight flight-sim demo — one level, built on
